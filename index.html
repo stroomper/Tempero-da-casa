@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempero Caseiro | Pedido de Marmitas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <section class="order-panel" aria-labelledby="titulo-principal">
+            <header class="brand-header">
+                <span class="brand-badge">Delivery de Marmitas</span>
+                <h1 id="titulo-principal">Tempero Caseiro</h1>
+                <p>Monte seu pedido e envie direto pelo WhatsApp.</p>
+            </header>
+
+            <form id="formPedido" class="order-form">
+                <div class="field-group">
+                    <label for="nome">Nome do cliente</label>
+                    <input type="text" id="nome" name="nome" required placeholder="Digite seu nome">
+                </div>
+
+                <div class="field-group">
+                    <label for="empresa">Empresa ou local de entrega</label>
+                    <input type="text" id="empresa" name="empresa" required placeholder="Ex: Escritório, loja, residência">
+                </div>
+
+                <div class="field-group">
+                    <label for="diaSemana">Dia do cardápio</label>
+                    <select id="diaSemana" name="diaSemana" required>
+                        <option value="">Selecione o dia</option>
+                        <option value="Segunda-feira">Segunda-feira</option>
+                        <option value="Terça-feira">Terça-feira</option>
+                        <option value="Quarta-feira">Quarta-feira</option>
+                        <option value="Quinta-feira">Quinta-feira</option>
+                        <option value="Sexta-feira">Sexta-feira</option>
+                        <option value="Sábado">Sábado</option>
+                    </select>
+                </div>
+
+                <section id="cardapio-container" class="menu-section" aria-live="polite" hidden>
+                    <h2>Cardápio disponível</h2>
+                    <div id="lista-marmitas" class="menu-list"></div>
+                </section>
+
+                <button type="submit" class="btn-enviar">Enviar pedido no WhatsApp</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
